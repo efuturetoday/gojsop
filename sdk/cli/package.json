@@ -32,9 +32,9 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
+    "@types/node": "^22.20.7",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5"
+    "vite": "^8.4.0"
   },
   "peerDependencies": {
     "vite": ">=7"
